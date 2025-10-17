@@ -1,0 +1,62 @@
+/* Button styles */
+#formDropdownBtn {
+  margin-right: 5px !important;
+  background: #0069d9 !important;
+  color: #fff !important;
+}
+
+/* Dropdown menu styles */
+.test-drive-dropdown {
+  display: none;
+  position: absolute;
+  background: #fff;
+  border: 1px solid #ccc;
+  z-index: 9999;
+  padding: 6px;
+  min-width: 200px;
+  border-radius: 6px;
+}
+
+/* Dropdown item */
+.test-drive-dropdown-item {
+  padding: 8px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.test-drive-dropdown-item:hover {
+  background: #f2f4f7;
+}
+
+/* Modal overlay for the form */
+.test-drive-modal-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center; justify-content: center;
+  z-index: 9999;
+}
+
+.test-drive-modal-box {
+  position: relative;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 700px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.test-drive-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #888;
+}

@@ -1,0 +1,225 @@
+ <div class="main-menu menu-fixed menu-light menu-accordion menu-shadow" data-scroll-to-active="true">
+     <div class="navbar-header">
+         <ul class="nav navbar-nav flex-row">
+             <li class="nav-item me-auto"><a class="navbar-brand"
+                     href="../../../html/ltr/vertical-menu-template/index.html"><span class="brand-logo">
+                         <svg viewbox="0 0 139 95" version="1.1" xmlns="http://www.w3.org/2000/svg"
+                             xmlns:xlink="http://www.w3.org/1999/xlink" height="24">
+                             <defs>
+                                 <lineargradient id="linearGradient-1" x1="100%" y1="10.5120544%" x2="50%"
+                                     y2="89.4879456%">
+                                     <stop stop-color="#000000" offset="0%"></stop>
+                                     <stop stop-color="#FFFFFF" offset="100%"></stop>
+                                 </lineargradient>
+                                 <lineargradient id="linearGradient-2" x1="64.0437835%" y1="46.3276743%" x2="37.373316%"
+                                     y2="100%">
+                                     <stop stop-color="#EEEEEE" stop-opacity="0" offset="0%"></stop>
+                                     <stop stop-color="#FFFFFF" offset="100%"></stop>
+                                 </lineargradient>
+                             </defs>
+                             <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                                 <g id="Artboard" transform="translate(-400.000000, -178.000000)">
+                                     <g id="Group" transform="translate(400.000000, 178.000000)">
+                                         <path class="text-primary" id="Path"
+                                             d="M-5.68434189e-14,2.84217094e-14 L39.1816085,2.84217094e-14 L69.3453773,32.2519224 L101.428699,2.84217094e-14 L138.784583,2.84217094e-14 L138.784199,29.8015838 C137.958931,37.3510206 135.784352,42.5567762 132.260463,45.4188507 C128.736573,48.2809251 112.33867,64.5239941 83.0667527,94.1480575 L56.2750821,94.1480575 L6.71554594,44.4188507 C2.46876683,39.9813776 0.345377275,35.1089553 0.345377275,29.8015838 C0.345377275,24.4942122 0.230251516,14.560351 -5.68434189e-14,2.84217094e-14 Z"
+                                             style="fill:currentColor"></path>
+                                         <path id="Path1"
+                                             d="M69.3453773,32.2519224 L101.428699,1.42108547e-14 L138.784583,1.42108547e-14 L138.784199,29.8015838 C137.958931,37.3510206 135.784352,42.5567762 132.260463,45.4188507 C128.736573,48.2809251 112.33867,64.5239941 83.0667527,94.1480575 L56.2750821,94.1480575 L32.8435758,70.5039241 L69.3453773,32.2519224 Z"
+                                             fill="url(#linearGradient-1)" opacity="0.2"></path>
+                                         <polygon id="Path-2" fill="#000000" opacity="0.049999997"
+                                             points="69.3922914 32.4202615 32.8435758 70.5039241 54.0490008 16.1851325">
+                                         </polygon>
+                                         <polygon id="Path-21" fill="#000000" opacity="0.099999994"
+                                             points="69.3922914 32.4202615 32.8435758 70.5039241 58.3683556 20.7402338">
+                                         </polygon>
+                                         <polygon id="Path-3" fill="url(#linearGradient-2)" opacity="0.099999994"
+                                             points="101.428699 0 83.0667527 94.1480575 130.378721 47.0740288">
+                                         </polygon>
+                                     </g>
+                                 </g>
+                             </g>
+                         </svg></span>
+                     <h2 class="brand-text">Noloco</h2>
+                 </a></li>
+             <li class="nav-item nav-toggle"><a class="nav-link modern-nav-toggle pe-0" data-bs-toggle="collapse"><i
+                         class="d-block d-xl-none text-primary toggle-icon font-medium-4" data-feather="x"></i><i
+                         class="d-none d-xl-block collapse-toggle-icon font-medium-4  text-primary" data-feather="disc"
+                         data-ticon="disc"></i></a></li>
+         </ul>
+     </div>
+     <div class="shadow-bottom"></div>
+     <div class="main-menu-content">
+         <ul class="navigation navigation-main" id="main-menu-navigation" data-menu="menu-navigation">
+             <li class="nav-item">
+                 <a class="d-flex align-items-center" href="Javascript:;">
+                     <i data-feather="home"></i>
+                     <span class="menu-title text-truncate">Dashboards</span>
+                 </a>
+             </li>
+             <li class=" navigation-header"><span data-i18n="Apps &amp; Pages">Settings</span><i
+                     data-feather="more-horizontal"></i>
+             </li>
+             <li class="nav-item">
+                 <a class="d-flex align-items-center" href="#">
+                     <i data-feather="settings"></i>
+                     <span class="menu-title text-truncate">Settings</span>
+                 </a>
+                 <ul class="menu-content">
+                     <li><a class="d-flex align-items-center {{ Route::is('admin.setting.index') ? 'active' : '' }}"
+                             href="{{ route('admin.setting.index') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">GHL Setting</span></a>
+                     </li>
+                     <li><a class="d-flex align-items-center {{ Route::is('admin.setting.noloco') ? 'active' : '' }}"
+                             href="{{ route('admin.setting.noloco') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Noloco
+                                 Setting</span></a>
+                     </li>
+                     <li><a class="d-flex align-items-center {{ request()->route('type') === 'deals' ? 'active' : '' }}"
+                             href="{{ route('admin.setting.mapping', 'deals') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Deals
+                                 Mapping</span></a>
+                     </li>
+                     <li><a class="d-flex align-items-center {{ request()->route('type') === 'creditApps' ? 'active' : '' }}"
+                             href="{{ route('admin.setting.mapping', 'creditApps') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Credit App
+                                 Mapping</span></a>
+                     </li>
+                 </ul>
+             </li>
+             <li class="nav-item">
+                 <a class="d-flex align-items-center" href="#">
+                     <i data-feather="database"></i>
+                     <span class="menu-title text-truncate">Crud Settings</span>
+                 </a>
+                 <ul class="menu-content">
+                     @php($currentParam = request()->route('id'))
+                     <li><a class="d-flex align-items-center {{ $currentParam === 'sources' ? 'active' : '' }}"
+                             href="{{ route('admin.setting.crud', 'sources') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Sources</span></a>
+                     </li>
+                     <li><a class="d-flex align-items-center {{ $currentParam === 'id_type' ? 'active' : '' }}"
+                             href="{{ route('admin.setting.crud', 'id_type') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">ID Type</span></a>
+                     </li>
+                     <li><a class="d-flex align-items-center {{ $currentParam === 'state_id' ? 'active' : '' }}"
+                             href="{{ route('admin.setting.crud', 'state_id') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">State ID</span></a>
+                     </li>
+                     <li><a class="d-flex align-items-center {{ $currentParam === 'residence_type' ? 'active' : '' }}"
+                             href="{{ route('admin.setting.crud', 'residence_type') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Residence
+                                 Type</span></a></li>
+                     <li><a class="d-flex align-items-center {{ $currentParam === 'previous_residence_type' ? 'active' : '' }}"
+                             href="{{ route('admin.setting.crud', 'previous_residence_type') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Previous
+                                 Residence</span></a></li>
+                     <li><a class="d-flex align-items-center {{ $currentParam === 'employment_status' ? 'active' : '' }}"
+                             href="{{ route('admin.setting.crud', 'employment_status') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Employment
+                                 Status</span></a></li>
+                     <li><a class="d-flex align-items-center {{ $currentParam === 'previous_employment_status' ? 'active' : '' }}"
+                             href="{{ route('admin.setting.crud', 'previous_employment_status') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Previous
+                                 Employment</span></a></li>
+                     <li><a class="d-flex align-items-center {{ $currentParam === 'income_frequency' ? 'active' : '' }}"
+                             href="{{ route('admin.setting.crud', 'income_frequency') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Income
+                                 Frequency</span></a></li>
+                 </ul>
+             </li>
+
+             <li class="nav-item">
+                 <a class="d-flex align-items-center" href="#">
+                     <i data-feather="file-text"></i>
+                     <span class="menu-title text-truncate">CSV Settings</span>
+                 </a>
+                 <ul class="menu-content">
+                     <li><a class="d-flex align-items-center {{ Route::is('admin.mappings.csv.index') ? 'active' : '' }}"
+                             href="{{ route('admin.mappings.csv.index') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Inbounding</span></a>
+                     </li>
+                     <li><a class="d-flex align-items-center {{ Route::is('admin.mappings.csv.outbound.index') ? 'active' : '' }}"
+                             href="{{ route('admin.mappings.csv.outbound.index') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Outbonding</span></a>
+                     </li>
+                 </ul>
+             </li>
+             <li class=" navigation-header"><span data-i18n="Apps &amp; Pages">Apps &amp; Pages</span><i
+                     data-feather="more-horizontal"></i>
+             </li>
+
+
+             <li class="nav-item">
+                 <a class="d-flex align-items-center {{ Route::is('admin.dropdown.matchables.index') ? 'active' : '' }}"
+                     href="{{ route('admin.dropdown.matchables.index') }}">
+                     <i data-feather="list"></i>
+                     <span class="menu-title text-truncate">Matchables</span>
+                 </a>
+             </li>
+
+             <li class="nav-item">
+                 <a class="d-flex align-items-center {{ Route::is('admin.scripts.index') ? 'active' : '' }}"
+                     href="{{ route('admin.scripts.index') }}">
+                     <i data-feather="code"></i>
+                     <span class="menu-title text-truncate">Scripts</span>
+                 </a>
+             </li>
+
+             <li class="nav-item">
+                 <a class="d-flex align-items-center" href="#">
+                     <i data-feather="map"></i>
+                     <span class="menu-title text-truncate">Mapping</span>
+                 </a>
+                 <ul class="menu-content">
+                     <li><a class="d-flex align-items-center {{ Route::is('admin.mappings.custom.index') ? 'active' : '' }}"
+                             href="{{ route('admin.mappings.custom.index') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Extension</span></a>
+                     </li>
+                     <li><a class="d-flex align-items-center {{ request()->routeIs('admin.mappings.customer.form') && request()->route('prefix') === 'deals' ? 'active' : '' }}"
+                             href="{{ route('admin.mappings.customer.form', 'deals') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Customer
+                                 (Deals)</span></a></li>
+                     <li><a class="d-flex align-items-center {{ request()->routeIs('admin.mappings.coborrower.form') && request()->route('prefix') === 'deals' ? 'active' : '' }}"
+                             href="{{ route('admin.mappings.coborrower.form', 'deals') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Coborrower
+                                 (Deals)</span></a></li>
+                     <li><a class="d-flex align-items-center {{ request()->routeIs('admin.mappings.customer.form') && request()->route('prefix') === 'creditApps' ? 'active' : '' }}"
+                             href="{{ route('admin.mappings.customer.form', 'creditApps') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Customer (Credit
+                                 Apps)</span></a></li>
+                     <li><a class="d-flex align-items-center {{ request()->routeIs('admin.mappings.coborrower.form') && request()->route('prefix') === 'creditApps' ? 'active' : '' }}"
+                             href="{{ route('admin.mappings.coborrower.form', 'creditApps') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Coborrower (Credit
+                                 Apps)</span></a></li>
+                     <li><a class="d-flex align-items-center {{ Route::is('admin.mappings.deals.form') ? 'active' : '' }}"
+                             href="{{ route('admin.mappings.deals.form') }}">
+                             <i data-feather="circle"></i><span class="menu-item text-truncate">Deals</span></a></li>
+                 </ul>
+             </li>
+
+             <li class="nav-item">
+                 <a class="d-flex align-items-center {{ Route::is('admin.logs.history') ? 'active' : '' }}"
+                     href="{{ route('admin.logs.history', 'deals') }}">
+                     <i data-feather="activity"></i>
+                     <span class="menu-title text-truncate">Logs History</span>
+                 </a>
+             </li>
+
+             <li class="nav-item">
+                 <a class="d-flex align-items-center {{ Route::is('admin.scriptings.index') ? 'active' : '' }}"
+                     href="{{ route('admin.scriptings.index') }}">
+                     <i data-feather="terminal"></i>
+                     <span class="menu-title text-truncate">Scriptings</span>
+                 </a>
+             </li>
+
+             <li class="nav-item">
+                 <a class="d-flex align-items-center {{ Route::is('admin.dealers.index') ? 'active' : '' }}"
+                     href="{{ route('admin.dealers.index') }}">
+                     <i data-feather="users"></i>
+                     <span class="menu-title text-truncate">Dealers</span>
+                 </a>
+             </li>
+         </ul>
+     </div>
+ </div>

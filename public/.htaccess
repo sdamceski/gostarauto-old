@@ -1,0 +1,31 @@
+<IfModule mod_rewrite.c>
+    <IfModule mod_negotiation.c>
+        Options -MultiViews -Indexes
+    </IfModule>
+
+    RewriteEngine On
+
+    # Redirect trailing slashes...
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.+)/$ /$1 [L,R=301]
+
+    # Handle Front Controller...
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+
+    # Ensure Authorization Header is passed to PHP
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Laravel 10+ fix for subdirectory deployments (optional safety)
+    RewriteCond %{REQUEST_URI} !^/index\.php
+    RewriteRule ^(.+)$ index.php [L,QSA]
+</IfModule>
+
+<IfModule !mod_rewrite.c>
+    <FilesMatch "\.php$">
+        SetHandler "proxy:unix:/usr/local/apps/php81/var/fpm-gostarauto.sock|fcgi://localhost"
+    </FilesMatch>
+    DirectoryIndex index.php
+</IfModule>

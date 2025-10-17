@@ -1,0 +1,24 @@
+.test-injected-btn {
+  margin-right: 5px;
+  background: #1976d2;
+  top: 0px;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.test-injected-btn:hover,
+.test-injected-btn:focus {
+  background: #1562ae;
+}
+
+.test-injected-span {
+  position: relative;
+}
